@@ -1,0 +1,30 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Derived pipeline runtime and index artifacts
+canon/state.json
+canon/fts_index.sqlite
+examples/**/canon/state.json
+examples/**/canon/fts_index.sqlite
+runtime/
+examples/**/runtime/
+backups/
+examples/**/backups/
+*.tmp
+
+# Secrets and local configuration overrides
+.env
+.env.*
+*.key
+*.pem
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

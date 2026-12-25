@@ -1,0 +1,63 @@
+{
+  "genre_profile": "mystery_procedural",
+  "target_unit": "words",
+  "target_range": [1800, 2800],
+  "banned_prefix_pattern": "",
+  "prefix_whitelist": [],
+  "exclamation_limits": {
+    "total": 14,
+    "narration": 4,
+    "double": 1,
+    "ratio_pct": 16.0
+  },
+  "cliche_patterns": {
+    "everything_clicked": "\\beverything (?:suddenly )?clicked into place\\b",
+    "a_chill_ran": "\\ba chill ran down (?:her|his|their) spine\\b",
+    "little_did_know": "\\blittle did (?:she|he|they) know\\b",
+    "not_x_but_y": "\\bnot\\s+[^.!?\\n]{1,40},\\s+but\\s+(?:rather|instead)\\b"
+  },
+  "repeat_adverbs": [
+    "quietly",
+    "sharply",
+    "suddenly",
+    "carefully",
+    "slowly",
+    "narrowly"
+  ],
+  "static_habit_limits": {
+    "narrowed": 2,
+    "muttered": 2,
+    "stared": 2
+  },
+  "auto_habit_ngram": {
+    "mode": "word",
+    "min_len": 2,
+    "max_len": 4,
+    "chapter_warn_count": 4,
+    "volume_warn_count": 14
+  },
+  "extra_stopwords": [],
+  "relative_time_pattern": "\\b(?:yesterday|last night|two nights ago|earlier today|tonight|tomorrow|an hour ago)\\b",
+  "spoiler_firewall": [
+    {
+      "term": "duplicate manifest",
+      "unlock_vol": 1,
+      "unlock_ch": 24
+    },
+    {
+      "term": "false alibi",
+      "unlock_vol": 1,
+      "unlock_ch": 28
+    }
+  ],
+  "proximity_bans": [
+    {
+      "anchor": "evidence locker|vault",
+      "forbidden": "\\bkeycard\\b",
+      "window": 60,
+      "canonical": "physical brass padlock"
+    }
+  ],
+  "address_watch": [],
+  "protected_lines": []
+}

@@ -1,0 +1,50 @@
+{
+  "genre_profile": "multi_pov_ensemble_epic",
+  "target_unit": "words",
+  "target_range": [2500, 3800],
+  "banned_prefix_pattern": "",
+  "prefix_whitelist": [],
+  "exclamation_limits": {
+    "total": 16,
+    "narration": 4,
+    "double": 1,
+    "ratio_pct": 16.0
+  },
+  "cliche_patterns": {
+    "as_if_on_cue": "\\bas if on cue\\b",
+    "for_a_long_moment": "\\bfor a long moment\\b",
+    "a_sense_of": "\\ba sense of\\s+(?:dread|foreboding|purpose)\\b"
+  },
+  "repeat_adverbs": [
+    "slowly",
+    "grimly",
+    "quietly",
+    "swiftly",
+    "suddenly",
+    "heavily"
+  ],
+  "static_habit_limits": {
+    "jaw tightened": 1,
+    "exhaled": 2,
+    "glanced": 3
+  },
+  "auto_habit_ngram": {
+    "mode": "word",
+    "min_len": 2,
+    "max_len": 4,
+    "chapter_warn_count": 5,
+    "volume_warn_count": 18
+  },
+  "extra_stopwords": [],
+  "relative_time_pattern": "\\b(?:yesterday|last night|three days ago|last week|tonight|tomorrow|at dawn)\\b",
+  "spoiler_firewall": [
+    {
+      "term": "Northern Concordat",
+      "unlock_vol": 4,
+      "unlock_ch": 110
+    }
+  ],
+  "proximity_bans": [],
+  "address_watch": [],
+  "protected_lines": []
+}

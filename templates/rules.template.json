@@ -1,0 +1,79 @@
+{
+  "genre_profile": "grounded_slice_of_life",
+  "target_unit": "words",
+  "target_range": [1600, 2600],
+  "banned_prefix_pattern": "",
+  "prefix_whitelist": [],
+  "exclamation_limits": {
+    "total": 10,
+    "narration": 2,
+    "double": 0,
+    "ratio_pct": 12.0
+  },
+  "cliche_patterns": {
+    "not_x_but_y": "\\bnot\\s+[^.!?\\n]{1,40},\\s+but\\s+(?:rather|simply|instead)\\b",
+    "at_that_moment": "\\bat that exact moment\\b",
+    "a_wave_of": "\\ba wave of\\s+(?:relief|dread|emotion|realization)\\b",
+    "let_out_a_breath": "\\blet out a breath (?:she|he|they) didn'?t know\\b",
+    "suddenly": "\\bsuddenly\\b"
+  },
+  "repeat_adverbs": [
+    "quietly",
+    "slowly",
+    "gently",
+    "softly",
+    "sharply",
+    "suddenly",
+    "barely",
+    "merely"
+  ],
+  "static_habit_limits": {
+    "nodded": 2,
+    "shrugged": 2,
+    "frowned": 2,
+    "sighed": 2
+  },
+  "auto_habit_ngram": {
+    "mode": "word",
+    "min_len": 2,
+    "max_len": 4,
+    "chapter_warn_count": 4,
+    "volume_warn_count": 15
+  },
+  "extra_stopwords": [],
+  "relative_time_pattern": "\\b(?:yesterday|last night|two days ago|the other day|this morning|tonight|tomorrow)\\b",
+  "spoiler_firewall": [
+    {
+      "term": "cipher_band",
+      "unlock_vol": 2,
+      "unlock_ch": 40
+    },
+    {
+      "term": "submerged vault",
+      "unlock_vol": 3,
+      "unlock_ch": 72
+    }
+  ],
+  "proximity_bans": [
+    {
+      "anchor": "Elena|Vance",
+      "forbidden": "\\bfountain pen\\b",
+      "window": 60,
+      "canonical": "mechanical pencil"
+    },
+    {
+      "anchor": "Tower 7|control room",
+      "forbidden": "\\belevator\\b",
+      "window": 70,
+      "canonical": "spiral iron staircase (no elevator)"
+    }
+  ],
+  "address_watch": [
+    {
+      "present_char": "char_marcus",
+      "suspect_in_quote": "\\bMr\\.\\s*Sato\\b|\\bProfessor\\b",
+      "hint": "Marcus addresses Soren as 'Doc' or 'Dr. Sato' (ignore if spoken by a visitor)"
+    }
+  ],
+  "protected_lines": []
+}

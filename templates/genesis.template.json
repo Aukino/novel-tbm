@@ -1,0 +1,41 @@
+{
+  "project_title": "Placeholder Novel Title",
+  "calendar_epoch": "2028-10-01",
+  "ledger": {
+    "cash": 450.0,
+    "supply_credits": 12
+  },
+  "characters": {
+    "char_elena": {
+      "name": "Elena Vance",
+      "birth_year": 2001,
+      "status": "active",
+      "knows": "relay_overclock basics; unaware of cipher_band origin"
+    },
+    "char_marcus": {
+      "name": "Marcus Hale",
+      "birth_year": 1998,
+      "status": "active",
+      "knows": "harbor logistics; unaware of missing sector logs"
+    },
+    "char_soren": {
+      "name": "Dr. Soren Sato",
+      "birth_year": 1974,
+      "status": "active",
+      "knows": "archive protocol and tide-lock safety limits"
+    }
+  },
+  "items": {
+    "item_logbook": {
+      "owner": "char_elena",
+      "last_ch": 0,
+      "note": "Waterproof shift logbook (blue cloth cover)"
+    },
+    "item_brass_key": {
+      "owner": "char_soren",
+      "last_ch": 0,
+      "note": "Primary tide-lock key A"
+    }
+  },
+  "threads": {}
+}

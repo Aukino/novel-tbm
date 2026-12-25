@@ -1,0 +1,36 @@
+{
+  "mechanisms": [
+    {
+      "id": "mech_relay_overclock",
+      "name": "Signal Relay Overclock",
+      "strict_separate_from": ["mech_tide_lock", "mech_cipher_band"],
+      "trigger": "Manual override at a coastal relay terminal when normal bandwidth fails",
+      "causal_chain": "Sustained overdrive -> capacitor thermal saturation -> automatic circuit breaker trip -> mandatory 40-minute cooldown before re-ignition",
+      "cost_tiers": {
+        "idle": "Standard grid draw; indefinite standby",
+        "burst_short": "5-minute high-gain pulse; consumes 1 reserve battery cell",
+        "sustained_max": "18-minute emergency broadcast; fuses primary coil and requires workshop replacement"
+      },
+      "hard_limits": [
+        "Cannot penetrate underwater steel hulls without a surface buoy",
+        "Cannot be restarted mid-cooldown without burning the terminal board"
+      ],
+      "anti_deus_ex_machina": "Strictly a diagnostic/communication tool with hard thermal cooldowns; cannot override physical locks or remote machinery"
+    },
+    {
+      "id": "mech_tide_lock",
+      "name": "Harbor Tide-Lock Interlock",
+      "strict_separate_from": ["mech_relay_overclock"],
+      "trigger": "Mechanical twin-key turn inside the harbor control booth during slack water",
+      "causal_chain": "Dual physical keys engaged -> hydraulic pressure equalizes over 90 seconds -> gate pins release",
+      "cost_tiers": {
+        "standard": "Requires two authorized keys present simultaneously on site"
+      },
+      "hard_limits": [
+        "Fully air-gapped from the radio relay network",
+        "Cannot operate when tidal differential exceeds 1.8 meters"
+      ],
+      "anti_deus_ex_machina": "Physical air-gap prevents any remote hacking shortcut; characters must solve access on site"
+    }
+  ]
+}

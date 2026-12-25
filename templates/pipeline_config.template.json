@@ -1,0 +1,23 @@
+{
+  "writer_model": {
+    "vendor": "google",
+    "model": "gemini-pro"
+  },
+  "reviewer_model": {
+    "vendor": "openai",
+    "model": "gpt-codex-or-flagship"
+  },
+  "fallback_reviewer_model": {
+    "vendor": "anthropic",
+    "model": "claude-sonnet"
+  },
+  "extractor_model": {
+    "vendor": "google",
+    "model": "gemini-flash"
+  },
+  "autonomy_mode": "semi_auto",
+  "max_unreviewed_chars": 100000,
+  "max_unverified_cross_units": 1,
+  "auto_apply_vol_end_l0_only": false,
+  "allow_auto_open_next_vol": false
+}

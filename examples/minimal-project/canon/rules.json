@@ -1,0 +1,62 @@
+{
+  "genre_profile": "grounded_slice_of_life",
+  "target_unit": "words",
+  "target_range": [120, 600],
+  "banned_prefix_pattern": "",
+  "prefix_whitelist": [],
+  "exclamation_limits": {
+    "total": 6,
+    "narration": 2,
+    "double": 0,
+    "ratio_pct": 15.0
+  },
+  "cliche_patterns": {
+    "at_that_moment": "\\bat that exact moment\\b",
+    "a_wave_of": "\\ba wave of\\s+(?:relief|dread|emotion)\\b"
+  },
+  "repeat_adverbs": ["quietly", "slowly", "suddenly"],
+  "static_habit_limits": {
+    "nodded": 2,
+    "frowned": 2
+  },
+  "auto_habit_ngram": {
+    "mode": "word",
+    "min_len": 2,
+    "max_len": 4,
+    "chapter_warn_count": 3,
+    "volume_warn_count": 6
+  },
+  "extra_stopwords": [],
+  "relative_time_pattern": "\\b(?:yesterday|last night|two days ago|this morning|tonight|tomorrow)\\b",
+  "spoiler_firewall": [
+    {
+      "term": "submerged vault",
+      "unlock_vol": 2,
+      "unlock_ch": 40
+    }
+  ],
+  "proximity_bans": [
+    {
+      "anchor": "Elena|Vance",
+      "forbidden": "\\bfountain pen\\b",
+      "window": 60,
+      "canonical": "mechanical pencil"
+    },
+    {
+      "anchor": "Tower 7|control room",
+      "forbidden": "\\belevator\\b",
+      "window": 70,
+      "canonical": "spiral iron staircase"
+    }
+  ],
+  "address_watch": [
+    {
+      "present_char": "char_marcus",
+      "suspect_in_quote": "\\bProfessor\\b",
+      "hint": "Marcus addresses Soren as 'Doc' or 'Dr. Sato'"
+    }
+  ],
+  "protected_lines": [
+    "The foghorn answered from somewhere beyond the outer breakwater."
+  ]
+}

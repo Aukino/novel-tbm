@@ -1,0 +1,34 @@
+{
+  "mechanisms": [
+    {
+      "id": "mech_relay_overclock",
+      "name": "Signal Relay Overclock",
+      "strict_separate_from": ["mech_tide_lock"],
+      "trigger": "Manual override at Tower 7 terminal when harbor fog attenuates standard VHF",
+      "causal_chain": "Sustained overdrive -> capacitor thermal saturation -> breaker trip -> mandatory 40-minute cooldown",
+      "cost_tiers": {
+        "idle": "Normal grid draw",
+        "burst_short": "5-minute high-gain pulse; consumes 1 reserve battery cell"
+      },
+      "hard_limits": [
+        "Cannot bypass the 40-minute cooldown without fusing the terminal board"
+      ],
+      "anti_deus_ex_machina": "Communication tool only; physically air-gapped from harbor locks"
+    },
+    {
+      "id": "mech_tide_lock",
+      "name": "Harbor Tide-Lock Interlock",
+      "strict_separate_from": ["mech_relay_overclock"],
+      "trigger": "Simultaneous twin-key turn inside the control booth during slack tide",
+      "causal_chain": "Dual keys turned -> hydraulic equalization over 90 seconds -> gate pins release",
+      "cost_tiers": {
+        "standard": "Requires both physical keys on site"
+      },
+      "hard_limits": [
+        "Air-gapped from radio relays",
+        "Blocked when tidal differential exceeds 1.8 meters"
+      ],
+      "anti_deus_ex_machina": "Prevents remote override shortcuts"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Novel TBM Chapter Event Delta",
+  "description": "Flat 10-field (+ optional motifs) JSONL line appended to canon/events.jsonl after each committed chapter.",
+  "type": "object",
+  "required": [
+    "ch",
+    "vol",
+    "date",
+    "loc",
+    "cast",
+    "ledger_delta",
+    "items_delta",
+    "quotes",
+    "threads_delta",
+    "ending_hook",
+    "summary"
+  ],
+  "properties": {
+    "ch": { "type": "integer", "minimum": 1 },
+    "vol": { "type": "integer", "minimum": 1 },
+    "pov_thread": { "type": "string", "default": "main" },
+    "date": { "type": "string", "format": "date" },
+    "loc": { "type": "string" },
+    "cast": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "ledger_delta": {
+      "type": "object",
+      "additionalProperties": { "type": "number" }
+    },
+    "items_delta": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["op", "item"],
+        "properties": {
+          "op": { "type": "string", "enum": ["acquire", "transfer", "reveal", "consume"] },
+          "item": { "type": "string" },
+          "owner": { "type": "string" },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "quotes": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "motifs": {
+      "type": "array",
+      "description": "Optional 0-2 recurring sensory or symbolic motifs for 0-token cross-volume FTS5 recall.",
+      "items": { "type": "string" }
+    },
+    "threads_delta": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "status": { "type": "string", "enum": ["open", "advanced", "scheduled", "resolved", "retired"] },
+          "note": { "type": "string" }
+        }
+      }
+    },
+    "ending_hook": { "type": "string" },
+    "summary": { "type": "string" }
+  }
+}
