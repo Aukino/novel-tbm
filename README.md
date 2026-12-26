@@ -21,6 +21,7 @@ Its single governing constraint is simple: **maximize narrative quality ceiling 
 | **v2.0 Pilot Volume Completion** | **99,962 characters** drafted across **4 writer sub-agent generations** | Proved short-lived writer rotation sustains voice over 100k chars |
 | **Hidden Post-Draft Rework (Vol 1)** | Finalized at **100,893 chars** after **3 revision rounds totaling 238 atomic fixes** | Exposed the hidden TCO of post-hoc rules and same-vendor self-review |
 | **Expanded Two-Volume Baseline** | **68 chapters / 196,550 effective characters** (Vol 2 under SOP v2.0: **95,657 chars**) | Vol 2 post-volume fixes dropped from **238 -> 5 (across 3 files)** |
+| **Completed Four-Volume Run (2026-12-26)** | **136 pieces (128 chapters + 8 extras) / 387,651 effective characters**, all four volumes final-locked with SHA-256 backups, full-book check **0/136 pending warnings** | End-to-end proof at ~390k chars: overnight unattended run finished Vols 3-4 with per-unit audit and compaction, no manual rescue |
 | **Measured Context Bloat at 200k** | Folded summary **5,425 chars** (mid-vol peak **~16,600**), outline **14,583**, cast **7,819**, canon **7,894** | Linear Markdown scaling collapses by Volumes 4-6; drove v3.x O(1) redesign |
 | **Net Token Cost (v3.2 vs. v2.0)** | **-55% to -70%** per-chapter context; **-85%+** rework TCO; **-20% to -40% net total token reduction** | Higher quality ceiling for strictly fewer tokens |
 
